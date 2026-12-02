@@ -1,10 +1,10 @@
 {
   "adsEnabled": true,
-  "appOpenId": "ca-app-pub-3940256099942544/9257395921",
-  "bannerId": "ca-app-pub-3940256099942544/9214589741",
-  "interstitialId": "ca-app-pub-3940256099942544/1033173712",
-  "rewardedId": "ca-app-pub-3940256099942544/5224354917",
-  "nativeId": "ca-app-pub-3940256099942544/2247696110",
+  "appOpenId": "ca-app-pub-5778837942045698/8880920774",
+  "bannerId": "ca-app-pub-5778837942045698/4984848307",
+  "interstitialId": "ca-app-pub-5778837942045698/2358684963",
+  "rewardedId": "ca-app-pub-5778837942045698/5719570817",
+  "nativeId": "ca-app-pub-5778837942045698/3879089037",
   "interstitialCooldownSeconds": 60,
   "appOpenCooldownSeconds": 60,
   "forceUpdate": false
