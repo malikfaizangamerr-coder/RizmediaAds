@@ -1,11 +1,14 @@
 {
-  "adsEnabled": false,
-  "appOpenId": "ca-app-pub-5778837942045698/8880920774",
-  "bannerId": "ca-app-pub-5778837942045698/4984848307",
-  "interstitialId": "ca-app-pub-5778837942045698/2358684963",
-  "rewardedId": "ca-app-pub-5778837942045698/5719570817",
-  "nativeId": "ca-app-pub-5778837942045698/3879089037",
+  "adsEnabled": true,
+  "unityGameId": "6238637",
+  "unityRewardedPlacementId": "Rewarded_Android",
+  "startIoAppId": "211328484",
+  "bannerEnabled": true,
+  "mrecEnabled": true,
+  "interstitialEnabled": true,
+  "returnAdEnabled": true,
+  "rewardedEnabled": true,
   "interstitialCooldownSeconds": 60,
-  "appOpenCooldownSeconds": 60,
+  "appOpenCooldownSeconds": 180,
   "forceUpdate": false
 }
